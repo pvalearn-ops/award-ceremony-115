@@ -310,16 +310,18 @@
     }
 
     .org-badge-dot {
-      width: 34px;
+      min-width: 38px;
       height: 34px;
-      border-radius: 50%;
+      padding: 0 11px;
+      border-radius: 999px;
       background: linear-gradient(135deg, var(--gold) 0%, var(--coral) 100%);
       display: grid;
       place-items: center;
       color: #fff;
-      font-family: "Outfit", sans-serif;
+      font-family: "Noto Sans TC", "Outfit", sans-serif;
       font-weight: 900;
-      font-size: 15px;
+      font-size: 14px;
+      letter-spacing: 0.05em;
       box-shadow: 0 4px 12px rgba(255, 86, 78, 0.35);
       flex-shrink: 0;
     }
@@ -1130,10 +1132,10 @@
     <!-- 3. Top Stage Header Pill -->
     <header class="stage-topbar">
       <div class="org-pill">
-        <div class="org-badge-dot">1st</div>
+        <div class="org-badge-dot">優等</div>
         <div class="org-pill-text">
           <span class="org-pill-name">社團法人中華產業機械設備協會</span>
-          <span class="org-pill-sub">115年度代行檢查機構年終考評・榮獲第一名</span>
+          <span class="org-pill-sub">115年度代行檢查機構年終考評・榮獲優等</span>
         </div>
       </div>
 
@@ -1247,7 +1249,7 @@
               </g>
               <g class="float-med">
                 <rect x="44" y="458" width="176" height="46" rx="23" fill="#ffffff" stroke="#ffb800" stroke-width="3" />
-                <text x="132" y="487" text-anchor="middle" font-size="18" font-weight="900" fill="#d97706">★ 考評第一名</text>
+                <text x="132" y="487" text-anchor="middle" font-size="18" font-weight="900" fill="#d97706">★ 考評優等</text>
               </g>
             </svg>
           </div>
@@ -1268,7 +1270,7 @@
             </h1>
             <div class="no1-ribbon-pill anim-in d3" style="margin-top: 18px;">
               <span>115年度代行檢查機構年終考評</span>
-              <span class="no1-num">第一名</span>
+              <span class="no1-num">優等</span>
             </div>
 
             <div class="glass-card anim-in d4" style="margin-top: 20px; display: flex; align-items: center; gap: 20px;">
@@ -1320,7 +1322,7 @@
             </p>
             <div class="no1-ribbon-pill anim-in d4" style="margin-top: 18px;">
               <span>社團法人中華產業機械設備協會</span>
-              <span class="no1-num">NO.1 第一名</span>
+              <span class="no1-num">榮獲 優等</span>
             </div>
             <div class="meta-strip anim-in d5" style="margin-top: 18px;">
               <div class="meta-chip">📅 115年12月18日（星期五）</div>
@@ -1330,7 +1332,7 @@
 
           <!-- Signature Interactive SVG + Generated Trophy Stage -->
           <div class="svg-stage-box anim-in d2">
-            <svg viewBox="0 0 600 600" class="trophy-interactive" onclick="celebrateTrophy(this, event)" role="img" aria-label="第一名榮耀獎盃動態互動">
+            <svg viewBox="0 0 600 600" class="trophy-interactive" onclick="celebrateTrophy(this, event)" role="img" aria-label="優等榮耀獎盃動態互動">
               <defs>
                 <radialGradient id="openGlow" cx="50%" cy="50%" r="50%">
                   <stop offset="0%" stop-color="#ffd952" stop-opacity="0.65" />
@@ -1406,7 +1408,7 @@
               <path d="M 105,478 Q 300,554 495,478" fill="none" stroke="#14264e" stroke-width="44" stroke-linecap="round" opacity="0.92" />
               <path d="M 105,478 Q 300,554 495,478" fill="none" stroke="#ffb800" stroke-width="3" stroke-dasharray="8 8" transform="translate(0,-17)" opacity="0.8" />
               <text font-size="22" font-weight="900" fill="#ffd952" letter-spacing="4">
-                <textPath href="#bannerCurve2" startOffset="50%" text-anchor="middle">★ 115年度年終考評 第一名 ★</textPath>
+                <textPath href="#bannerCurve2" startOffset="50%" text-anchor="middle">★ 115年度年終考評 優等 ★</textPath>
               </text>
             </svg>
           </div>
@@ -1448,7 +1450,7 @@
                 <circle cx="300" cy="145" r="8" fill="#10b981" />
                 <circle cx="300" cy="145" r="18" fill="none" stroke="#10b981" stroke-width="3" class="pulse-ring" />
                 <rect x="348" y="64" width="184" height="48" rx="24" fill="#14264e" />
-                <text x="440" y="95" text-anchor="middle" font-size="18" font-weight="900" fill="#ffd952">🏆 考評總成績 第一名</text>
+                <text x="440" y="95" text-anchor="middle" font-size="18" font-weight="900" fill="#ffd952">🏆 考評榮獲 優等</text>
               </g>
               <g class="float-delay">
                 <rect x="34" y="454" width="190" height="48" rx="24" fill="#ffffff" stroke="#00a8e8" stroke-width="3" />
@@ -1468,7 +1470,7 @@
               <span class="text-gradient-sky">社團法人中華產業機械設備協會</span>
             </h1>
             <p class="hero-subtitle anim-in d3" style="margin-top: 10px;">
-              以嚴謹精準的代行檢查專業，榮獲 <strong style="color: var(--coral-deep);">115年度年終考評第一名</strong> 最高肯定！
+              以嚴謹精準的代行檢查專業，榮獲 <strong style="color: var(--coral-deep);">115年度年終考評「優等」</strong> 高度肯定！
             </p>
 
             <div class="pillar-grid anim-in d4">
@@ -1496,7 +1498,7 @@
                   <circle cx="32" cy="32" r="28" fill="#fef3c7" />
                   <path d="M32,12 L37,24 L50,25 L40,34 L43,47 L32,40 L21,47 L24,34 L14,25 L27,24 Z" fill="#ffb800" class="sparkle-twinkle" />
                 </svg>
-                <div class="pillar-title">考評勇奪第一</div>
+                <div class="pillar-title">考評榮獲優等</div>
                 <div class="pillar-desc">115年度年終考評脫穎而出，展現團隊最高凝聚力！</div>
               </div>
             </div>
@@ -1571,7 +1573,7 @@
         <div class="climax-wrap">
           <!-- Giant Interactive Champion Trophy + Multi-Layer SVG Fireworks/Laurel/Gears -->
           <div class="svg-stage-box climax-trophy-box anim-in d1">
-            <svg viewBox="0 0 640 640" class="trophy-interactive" onclick="celebrateTrophy(this, event)" role="img" aria-label="頒發第一名獎項慶祝動畫">
+            <svg viewBox="0 0 640 640" class="trophy-interactive" onclick="celebrateTrophy(this, event)" role="img" aria-label="頒發優等獎項慶祝動畫">
               <defs>
                 <radialGradient id="climaxGlow" cx="50%" cy="48%" r="52%">
                   <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.95" />
@@ -1684,7 +1686,7 @@
                 <span>隆重頒發獎項</span>
               </div>
               <span style="font-size: clamp(16px, 1.45vw, 22px); font-weight: 900; color: var(--coral-deep); letter-spacing: 0.08em;">
-                🎊 狂賀・榮耀桂冠 🎊
+                🎊 狂賀・榮耀肯定 🎊
               </span>
             </div>
 
@@ -1705,7 +1707,7 @@
                 box-shadow: 0 16px 38px rgba(255, 77, 79, 0.42);
                 letter-spacing: 0.06em;
               ">
-                <span>🥇 榮獲 第一名</span>
+                <span>🏆 榮獲 優等</span>
               </div>
             </div>
 
@@ -1781,7 +1783,7 @@
                   background: linear-gradient(135deg, #ff4d4f, #ff8533); color: #fff;
                   padding: 6px 22px; border-radius: 999px; font-weight: 900;
                   font-size: clamp(18px, 1.8vw, 28px); box-shadow: 0 8px 20px rgba(255, 77, 79, 0.35);
-                ">🏆 年終考評 第一名</span>
+                ">🏆 年終考評 優等</span>
                 <span style="font-size: clamp(15px, 1.35vw, 22px); font-weight: 800; color: var(--ink-soft);">
                   115年12月18日（星期五）
                 </span>
@@ -1981,7 +1983,7 @@
         <!-- Populated dynamically by JS -->
       </div>
       <div class="dock-hint">
-        快捷鍵：← / → 切換流程 ｜ 1–9 跳轉階段 ｜ 空白鍵 / F 開關煙火音樂 ｜ C 合影倒數閃光 ｜ M 靜音切換 ｜ A 完整流程 ｜ H 隱藏控制列 ｜ F11 全螢幕
+        快捷鍵：← / → 切換流程 ｜ 1–9 跳轉階段 ｜ 空白鍵 / F 切換煙火＋頒獎音樂 ｜ B 背景音樂 ｜ + / - 調整音量 ｜ M 靜音 ｜ C 合影閃光 ｜ A 完整流程 ｜ H 隱藏控制列 ｜ F11 全螢幕
       </div>
     </nav>
   </div>
@@ -2014,14 +2016,12 @@
     let dockIdleTimer = null;
     let autoPlayTimer = null;
     let soundEnabled = true;
-    let celebrationActive = false;
+    let masterVolume = 0.85;       // 主音量 0.00 ~ 1.00，可用 + / - 鍵即時調整
+    let bgmWanted = true;          // 背景音樂 1214(1).MP3 預設啟用
+    let celebrationActive = false; // 煙火 + 頒獎音樂 1214.MP3 狀態
     let celebrationLoopTimer = null;
 
-    /* ==================== SYNCED FIREWORKS + 1214.MP3 CELEBRATION AUDIO ENGINE ==================== */
-    const MUSIC_VOLUME = 0.90;            // 1214.MP3 主角音量（清晰飽滿）
-    const SFX_VOL_WITH_MUSIC = 0.30;      // 搭配音樂時的煙火音量（清脆點綴，絕不蓋過 1214.MP3）
-    const SFX_VOL_SOLO = 0.58;            // 無背景音樂時的單發煙火音量
-
+    /* ==================== DUAL-TRACK MUSIC + SYNCED FIREWORKS AUDIO ENGINE ==================== */
     // 4 支經精準裁切至 0ms 爆炸起點的 Openverse CC0 煙火單發音效，確保音畫完全同步
     const SYNCED_FIREWORK_POPS = [
       { src: "assets/audio/fw_pop_1.mp3", leadMs: 55 },
@@ -2032,39 +2032,120 @@
     const activeAudioClips = new Set();
     let popIndex = 0;
 
-    // 預載入慶祝音樂 1214.MP3 與 4 支單發煙火音效
-    const bgMusic = new Audio("1214.MP3");
-    bgMusic.loop = true;
-    bgMusic.preload = "auto";
-    bgMusic.volume = 0;
-    let musicFadeFrame = null;
+    // 軌道 1：背景音樂 1214(1).MP3（平時典禮循環播放）
+    const bgmAudio = new Audio("1214(1).MP3");
+    bgmAudio.loop = true;
+    bgmAudio.preload = "auto";
+    bgmAudio.volume = 0;
+
+    // 軌道 2：頒獎慶祝音樂 1214.MP3（按煙火時切換播放）
+    const awardMusic = new Audio("1214.MP3");
+    awardMusic.loop = true;
+    awardMusic.preload = "auto";
+    awardMusic.volume = 0;
 
     SYNCED_FIREWORK_POPS.forEach(({ src }) => {
       const preload = new Audio(src);
       preload.preload = "auto";
     });
 
-    function fadeMusicTo(targetVol, durationMs, onDone) {
-      if (musicFadeFrame) cancelAnimationFrame(musicFadeFrame);
-      const startVol = bgMusic.volume;
+    function getBgmTargetVol() {
+      return Math.max(0, Math.min(1, masterVolume * 0.92));
+    }
+    function getAwardTargetVol() {
+      return Math.max(0, Math.min(1, masterVolume * 0.95));
+    }
+
+    // 獨立雙軌平滑淡入淡出（互不干擾，可同時交叉淡化）
+    function fadeAudioTo(audioEl, targetVol, durationMs, onDone) {
+      if (audioEl._fadeRaf) cancelAnimationFrame(audioEl._fadeRaf);
+      const startVol = audioEl.volume;
       const startTime = performance.now();
       function step(now) {
         const p = Math.min(1, (now - startTime) / durationMs);
-        bgMusic.volume = Math.max(0, Math.min(1, startVol + (targetVol - startVol) * p));
+        audioEl.volume = Math.max(0, Math.min(1, startVol + (targetVol - startVol) * p));
         if (p < 1) {
-          musicFadeFrame = requestAnimationFrame(step);
+          audioEl._fadeRaf = requestAnimationFrame(step);
         } else {
-          musicFadeFrame = null;
+          audioEl._fadeRaf = null;
           if (onDone) onDone();
         }
       }
-      musicFadeFrame = requestAnimationFrame(step);
+      audioEl._fadeRaf = requestAnimationFrame(step);
+    }
+
+    function updateAudioControlsUI() {
+      const pct = Math.round(masterVolume * 100);
+      const btnSound = document.getElementById("btn-sound");
+      if (btnSound) {
+        btnSound.textContent = soundEnabled ? `🔊 ${pct}%` : "🔇 靜音";
+        btnSound.classList.toggle("active-toggle", soundEnabled);
+      }
+      const btnBgm = document.getElementById("btn-bgm");
+      if (btnBgm) {
+        btnBgm.textContent = bgmWanted ? "🎵 背景開" : "🎵 背景關";
+        btnBgm.classList.toggle("active-toggle", bgmWanted && !celebrationActive);
+      }
+    }
+
+    function startBgmIfWanted(fadeMs = 550) {
+      if (!bgmWanted || celebrationActive) return;
+      bgmAudio.muted = !soundEnabled;
+      if (bgmAudio.paused) {
+        bgmAudio.volume = Math.min(bgmAudio.volume, 0.04);
+        const p = bgmAudio.play();
+        if (p && typeof p.catch === "function") {
+          p.catch(() => {});
+        }
+      }
+      fadeAudioTo(bgmAudio, getBgmTargetVol(), fadeMs);
+      updateAudioControlsUI();
+    }
+
+    function toggleBgm() {
+      bgmWanted = !bgmWanted;
+      if (bgmWanted) {
+        if (celebrationActive) {
+          // 若目前在煙火秀模式，按背景音樂就順暢切回背景音樂
+          toggleCelebrationShow();
+        } else {
+          startBgmIfWanted(450);
+        }
+      } else {
+        fadeAudioTo(bgmAudio, 0, 380, () => {
+          if (!bgmWanted || celebrationActive) bgmAudio.pause();
+        });
+      }
+      updateAudioControlsUI();
+    }
+
+    function adjustVolume(delta) {
+      masterVolume = Math.max(0, Math.min(1, Math.round((masterVolume + delta) * 20) / 20));
+      if (masterVolume > 0 && !soundEnabled) {
+        soundEnabled = true;
+        bgmAudio.muted = false;
+        awardMusic.muted = false;
+      }
+      // 即時套用至目前正在播放的音軌（無須等待淡化）
+      if (celebrationActive && !awardMusic.paused) {
+        if (awardMusic._fadeRaf) cancelAnimationFrame(awardMusic._fadeRaf);
+        awardMusic.volume = getAwardTargetVol();
+      } else if (bgmWanted && !bgmAudio.paused) {
+        if (bgmAudio._fadeRaf) cancelAnimationFrame(bgmAudio._fadeRaf);
+        bgmAudio.volume = getBgmTargetVol();
+      } else if (bgmWanted && !celebrationActive && bgmAudio.paused && masterVolume > 0) {
+        startBgmIfWanted(300);
+      }
+      updateAudioControlsUI();
     }
 
     function playSyncedPop(clipObj) {
-      if (!soundEnabled) return;
+      if (!soundEnabled || masterVolume <= 0) return;
       const clip = new Audio(clipObj.src);
-      clip.volume = celebrationActive ? SFX_VOL_WITH_MUSIC : SFX_VOL_SOLO;
+      // 煙火音效隨主音樂音量等比縮放，且壓在音樂之下絕不蓋過 1214.MP3
+      clip.volume = celebrationActive
+        ? Math.min(0.30, masterVolume * 0.34)
+        : Math.min(0.58, masterVolume * 0.65);
       activeAudioClips.add(clip);
       clip.addEventListener("ended", () => activeAudioClips.delete(clip), { once: true });
       clip.addEventListener("error", () => activeAudioClips.delete(clip), { once: true });
@@ -2092,34 +2173,46 @@
         btn.classList.remove("active-toggle");
         btn.classList.add("celebrate");
       }
+      updateAudioControlsUI();
     }
 
     function toggleCelebrationShow() {
       if (celebrationActive) {
-        // 再按一次：關閉音樂與連續煙火
+        // 再按一次：停止連續煙火，淡出頒獎音樂 1214.MP3，並自動淡回背景音樂 1214(1).MP3
         celebrationActive = false;
         clearTimeout(celebrationLoopTimer);
         celebrationLoopTimer = null;
         stage.classList.remove("turbo");
         updateCelebrationButton();
-        fadeMusicTo(0, 420, () => {
+
+        fadeAudioTo(awardMusic, 0, 420, () => {
           if (!celebrationActive) {
-            bgMusic.pause();
-            bgMusic.currentTime = 0;
+            awardMusic.pause();
+            awardMusic.currentTime = 0;
           }
         });
+
+        if (bgmWanted) {
+          startBgmIfWanted(580);
+        }
       } else {
-        // 按下啟動：播放 1214.MP3 + 持續同步發射煙火直到手動關閉
+        // 按下啟動：淡出背景音樂 1214(1).MP3 → 切換為頒獎音樂 1214.MP3 + 持續同步煙火
         celebrationActive = true;
         stage.classList.add("turbo");
         updateCelebrationButton();
 
-        bgMusic.muted = !soundEnabled;
-        bgMusic.currentTime = 0;
-        bgMusic.volume = 0.04;
-        const p = bgMusic.play();
+        if (!bgmAudio.paused) {
+          fadeAudioTo(bgmAudio, 0, 350, () => {
+            if (celebrationActive) bgmAudio.pause();
+          });
+        }
+
+        awardMusic.muted = !soundEnabled;
+        awardMusic.currentTime = 0;
+        awardMusic.volume = 0.04;
+        const p = awardMusic.play();
         if (p && typeof p.catch === "function") p.catch(() => {});
-        fadeMusicTo(MUSIC_VOLUME, 350);
+        fadeAudioTo(awardMusic, getAwardTargetVol(), 350);
 
         // 開場雙發同步煙火
         launchSyncedFirework(380, 290, 30);
@@ -2133,7 +2226,6 @@
           const delay = 820 + Math.random() * 520;
           celebrationLoopTimer = setTimeout(() => {
             if (!celebrationActive) return;
-            // 優先在舞台上方與左右兩側天空綻放，視覺燦爛且不遮擋主標文字
             const zones = [
               [220 + Math.random() * 340, 170 + Math.random() * 240],
               [1360 + Math.random() * 360, 170 + Math.random() * 240],
@@ -2141,7 +2233,6 @@
             ];
             const [tx, ty] = zones[Math.floor(Math.random() * zones.length)];
             launchSyncedFirework(tx, ty, 28);
-            // 偶爾搭配第二發對稱煙火增添節奏動感
             if (Math.random() < 0.35) {
               setTimeout(() => {
                 if (celebrationActive) {
@@ -2158,21 +2249,38 @@
 
     function toggleSound() {
       soundEnabled = !soundEnabled;
-      bgMusic.muted = !soundEnabled;
-      const btn = document.getElementById("btn-sound");
-      if (btn) {
-        btn.textContent = soundEnabled ? "🔊 音效" : "🔇 靜音";
-        btn.classList.toggle("active-toggle", soundEnabled);
-      }
+      bgmAudio.muted = !soundEnabled;
+      awardMusic.muted = !soundEnabled;
+      updateAudioControlsUI();
       if (!soundEnabled) {
         activeAudioClips.forEach((clip) => {
           try { clip.pause(); } catch {}
         });
         activeAudioClips.clear();
-      } else if (!celebrationActive) {
-        playSyncedPop(SYNCED_FIREWORK_POPS[3]);
+      } else {
+        if (bgmWanted && !celebrationActive && bgmAudio.paused) {
+          startBgmIfWanted(350);
+        }
       }
     }
+
+    // 瀏覽器首次互動後自動解鎖並柔和淡入背景音樂 1214(1).MP3
+    function unlockBgmOnFirstGesture(evt) {
+      if (evt.type === "keydown") {
+        const k = evt.key.toLowerCase();
+        if (k === " " || k === "f" || k === "b" || k === "m") return;
+      }
+      if (evt.target && evt.target.closest && evt.target.closest("#btn-celebrate, #btn-bgm, #btn-sound")) {
+        return;
+      }
+      if (bgmWanted && !celebrationActive && bgmAudio.paused) {
+        startBgmIfWanted(650);
+      }
+      window.removeEventListener("pointerdown", unlockBgmOnFirstGesture, true);
+      window.removeEventListener("keydown", unlockBgmOnFirstGesture, true);
+    }
+    window.addEventListener("pointerdown", unlockBgmOnFirstGesture, true);
+    window.addEventListener("keydown", unlockBgmOnFirstGesture, true);
 
     /* ==================== BUILD AGENDA BOARDS & OPERATOR DOCK ==================== */
     function renderAgendaBoards() {
@@ -2180,7 +2288,7 @@
         <div class="agenda-row ${s.highlight ? "highlight" : ""}" data-jump="${idx}" onclick="goToScene(${idx}); toggleAgendaModal(false);">
           <span class="agenda-time-tag">${s.time}</span>
           <span class="agenda-item-title">${s.title}</span>
-          ${idx === 5 ? '<span style="margin-left:auto; font-size:13px; font-weight:900; color:#e23730;">🥇 第一名</span>' : ""}
+          ${idx === 5 ? '<span style="margin-left:auto; font-size:13px; font-weight:900; color:#e23730;">🏆 優等</span>' : ""}
         </div>
       `).join("");
       document.getElementById("welcome-agenda-board").innerHTML = html;
@@ -2198,8 +2306,11 @@
       dockSteps.innerHTML = `
         ${stepsHtml}
         <span class="dock-divider"></span>
-        <button type="button" class="dock-action celebrate" id="btn-celebrate" onclick="toggleCelebrationShow()" title="按一次開啟 1214.MP3 與持續煙火，再按一次關閉 (F / 空白鍵)">🎉 煙火音樂</button>
-        <button type="button" class="dock-action active-toggle" id="btn-sound" onclick="toggleSound()" title="靜音切換 (M)">🔊 音效</button>
+        <button type="button" class="dock-action celebrate" id="btn-celebrate" onclick="toggleCelebrationShow()" title="按一次切換為 1214.MP3 頒獎音樂與持續煙火，再按一次恢復背景音樂 (F / 空白鍵)">🎉 煙火音樂</button>
+        <button type="button" class="dock-action active-toggle" id="btn-bgm" onclick="toggleBgm()" title="開關背景音樂 1214(1).MP3 (B)">🎵 背景開</button>
+        <button type="button" class="dock-action" onclick="adjustVolume(-0.05)" title="降低音樂音量 (-)">－</button>
+        <button type="button" class="dock-action active-toggle" id="btn-sound" onclick="toggleSound()" title="靜音切換 (M)">🔊 85%</button>
+        <button type="button" class="dock-action" onclick="adjustVolume(0.05)" title="提高音樂音量 (+)">＋</button>
         <button type="button" class="dock-action" onclick="triggerPhotoShutter()" title="大合影倒數快門 (C)">📸 合影</button>
         <button type="button" class="dock-action" onclick="toggleAgendaModal()" title="檢視完整流程 (A)">📋 流程</button>
         <button type="button" class="dock-action" id="btn-autoplay" onclick="toggleAutoPlay()" title="自動輪播展示 (P)">▶ 輪播</button>
@@ -2231,16 +2342,6 @@
         const idx = Number(row.getAttribute("data-jump"));
         row.style.outline = idx === next ? "2.5px solid #ff564e" : "none";
       });
-
-      // 若未手動開啟連續煙火音樂秀，切入重點場景時施放一組精準同步的開場小煙火
-      if (!celebrationActive) {
-        if (next === 2 || next === 7) {
-          setTimeout(() => launchSyncedFirework(480, 310, 26), 220);
-          setTimeout(() => launchSyncedFirework(1440, 290, 26), 480);
-        } else if (next === 5) {
-          setTimeout(() => launchSyncedSalvo(), 200);
-        }
-      }
     }
 
     /* ==================== AMBIENT FLOATING SVG PARTICLES ==================== */
@@ -2584,6 +2685,14 @@
       } else if (e.key === " " || e.key.toLowerCase() === "f") {
         e.preventDefault();
         toggleCelebrationShow();
+      } else if (e.key === "+" || e.key === "=" || e.code === "NumpadAdd") {
+        e.preventDefault();
+        adjustVolume(0.05);
+      } else if (e.key === "-" || e.key === "_" || e.code === "NumpadSubtract") {
+        e.preventDefault();
+        adjustVolume(-0.05);
+      } else if (e.key.toLowerCase() === "b") {
+        toggleBgm();
       } else if (e.key.toLowerCase() === "c") {
         triggerPhotoShutter();
       } else if (e.key.toLowerCase() === "m") {
@@ -2608,6 +2717,7 @@
     setInterval(updateClock, 1000);
     goToScene(2); // Open on energetic Opening Hero scene
     showDockTemporarily();
+    startBgmIfWanted(800); // 若瀏覽器允許自動播放則直接淡入背景音樂 1214(1).MP3
   </script>
 </body>
 </html>
