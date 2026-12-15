@@ -901,17 +901,17 @@
       height: clamp(242px, 48.5vh, 485px);
       transition-delay: 0.32s;
     }
-    /* Scene 8: 司儀結語與禮成 拍手謝幕（完整全身露腳鼓掌歡送，不遮擋中央主文） */
+    /* Scene 8: 司儀結語與禮成 拍手謝幕（完整全身露腳鼓掌歡送，完全不遮擋中央主文） */
     .finale-clap-left {
-      left: clamp(10px, 1.8vw, 36px);
+      left: clamp(8px, 1.4vw, 28px);
       bottom: clamp(12px, 2vh, 24px);
-      height: clamp(180px, 35.5vh, 355px);
+      height: clamp(165px, 31vh, 310px);
       transition-delay: 0.26s;
     }
     .finale-clap-right {
-      right: clamp(14px, 2.5vw, 48px);
+      right: clamp(12px, 2vw, 40px);
       bottom: clamp(12px, 2vh, 24px);
-      height: clamp(190px, 37.5vh, 375px);
+      height: clamp(174px, 32.5vh, 325px);
       transition-delay: 0.34s;
     }
     @media (max-width: 1024px) {
@@ -1998,10 +1998,10 @@
             <use href="#sparkle-star" x="520" y="54" fill="#ffb800" class="sparkle-twinkle" style="animation-delay:0.8s" />
           </svg>
 
-          <h1 class="hero-title-xl anim-in d3">
+          <h1 class="hero-title-xl anim-in d3" style="font-size: clamp(36px, 4.4vw, 72px);">
             典禮圓滿成功・<span class="text-gradient-gold">再創佳績！</span>
           </h1>
-          <p class="hero-subtitle anim-in d4" style="max-width: 920px;">
+          <p class="hero-subtitle anim-in d4" style="max-width: 720px; font-size: clamp(16px, 1.55vw, 25px);">
             誠摯感謝各位長官與貴賓蒞臨見證榮耀<br />
             <strong style="color: var(--ink);">社團法人中華產業機械設備協會</strong> 將持續精進，守護每一份安全！
           </p>
