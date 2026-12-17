@@ -888,37 +888,37 @@
       overflow: visible;
       z-index: 3;
     }
-    /* Scene 6: 全體大合影 拍手團隊（左右各 3 位全身露腳團員完美對稱，中間留白給真實合影貴賓） */
+    /* Scene 6: 全體大合影 拍手團隊（左 4 位＋右 3 位大方齊平，上方主標與中央合影區完全不被遮擋） */
     .photo-clap-left {
-      left: clamp(12px, 1.8vw, 36px);
-      bottom: clamp(14px, 2.2vh, 26px);
-      height: clamp(215px, 45vh, 450px);
+      left: clamp(6px, 0.9vw, 20px);
+      bottom: clamp(10px, 1.8vh, 22px);
+      height: clamp(225px, 48vh, 490px);
       transition-delay: 0.22s;
     }
     .photo-clap-right {
-      right: clamp(12px, 1.8vw, 36px);
-      bottom: clamp(14px, 2.2vh, 26px);
-      height: clamp(215px, 45vh, 450px);
+      right: clamp(6px, 0.9vw, 20px);
+      bottom: clamp(10px, 1.8vh, 22px);
+      height: clamp(216px, 46vh, 470px);
       transition-delay: 0.32s;
     }
-    /* Scene 8: 司儀結語與禮成 拍手謝幕（左右各 3 位全身露腳鼓掌歡送，完全不遮擋中央主文） */
+    /* Scene 8: 司儀結語與禮成 拍手謝幕（適中放大展現活力，同時確保「社團法人中華產業機械設備協會」完全不被遮擋） */
     .finale-clap-left {
-      left: clamp(8px, 1.4vw, 28px);
-      bottom: clamp(12px, 2vh, 24px);
-      height: clamp(155px, 30vh, 300px);
+      left: clamp(6px, 0.8vw, 18px);
+      bottom: clamp(10px, 1.8vh, 22px);
+      height: clamp(170px, 34.5vh, 355px);
       transition-delay: 0.26s;
     }
     .finale-clap-right {
-      right: clamp(8px, 1.4vw, 28px);
-      bottom: clamp(12px, 2vh, 24px);
-      height: clamp(155px, 30vh, 300px);
+      right: clamp(6px, 0.8vw, 18px);
+      bottom: clamp(10px, 1.8vh, 22px);
+      height: clamp(162px, 33vh, 340px);
       transition-delay: 0.34s;
     }
     @media (max-width: 1024px) {
-      .finale-clap-left { opacity: 0.38; height: 21vh; }
-      .finale-clap-right { opacity: 0.38; height: 21vh; }
-      .photo-clap-left { height: 32vh; }
-      .photo-clap-right { height: 32vh; }
+      .finale-clap-left { opacity: 0.5; height: 24vh; }
+      .finale-clap-right { opacity: 0.5; height: 23vh; }
+      .photo-clap-left { height: 33vh; }
+      .photo-clap-right { height: 31.6vh; }
     }
 
     /* Viewfinder brackets for Group Photo */
@@ -1811,7 +1811,7 @@
 
         <!-- Transparent AI-Matted Clapping Squad Videos + Interactive SVG Sparkles (Center stays open for real group photo!) -->
         <div class="clap-squad photo-clap-left" onclick="launchCelebrationBurst(event)" title="點擊互動慶祝">
-          <svg class="clap-aura-svg" viewBox="0 0 600 500" aria-hidden="true">
+          <svg class="clap-aura-svg" viewBox="0 0 680 500" aria-hidden="true">
             <defs>
               <radialGradient id="clapHaloL" cx="50%" cy="62%" r="50%">
                 <stop offset="0%" stop-color="#ffd952" stop-opacity="0.45" />
@@ -1819,19 +1819,19 @@
                 <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
               </radialGradient>
             </defs>
-            <ellipse cx="300" cy="310" rx="285" ry="195" fill="url(#clapHaloL)" />
+            <ellipse cx="340" cy="310" rx="325" ry="195" fill="url(#clapHaloL)" />
             <g transform="translate(88, 128)" opacity="0.34">
               <g class="gear-cw" fill="#ffb800" color="#f59e0b"><use href="#gear-12" transform="scale(0.55)" /></g>
             </g>
           </svg>
-          <video class="clap-video" src="assets/video/clapping_trio.webm" autoplay loop muted playsinline></video>
-          <svg class="clap-front-svg" viewBox="0 0 600 500" aria-hidden="true">
-            <use href="#sparkle-star" x="28" y="88" fill="#ff564e" class="sparkle-twinkle" />
-            <use href="#sparkle-star" x="572" y="92" fill="#00a8e8" class="sparkle-twinkle" style="animation-delay:0.8s" />
+          <video class="clap-video" src="assets/video/clapping_quad_left.webm" autoplay loop muted playsinline></video>
+          <svg class="clap-front-svg" viewBox="0 0 680 500" aria-hidden="true">
+            <use href="#sparkle-star" x="26" y="88" fill="#ff564e" class="sparkle-twinkle" />
+            <use href="#sparkle-star" x="654" y="92" fill="#00a8e8" class="sparkle-twinkle" style="animation-delay:0.8s" />
             <!-- Cheerful animated applause rhythm arcs outside shoulders -->
             <g fill="none" stroke="#ff8c37" stroke-width="4" stroke-linecap="round" opacity="0.72" class="sparkle-twinkle" style="animation-duration:1.7s;">
-              <path d="M 28,166 Q 12,148 26,130" />
-              <path d="M 572,164 Q 588,146 574,128" stroke="#ffb800" />
+              <path d="M 26,166 Q 10,148 24,130" />
+              <path d="M 654,164 Q 670,146 656,128" stroke="#ffb800" />
             </g>
           </svg>
         </div>
@@ -1945,7 +1945,7 @@
 
       <!-- ==================== SCENE 7: 10:50 圓滿禮成 ==================== -->
       <section class="scene" data-index="7" aria-label="圓滿禮成">
-        <div class="center-stack">
+        <div class="center-stack" style="margin-top: -3vh;">
           <div class="kicker-badge gold anim-in d1">
             <span>🎊 10:50</span>
             <span>典禮圓滿禮成</span>
@@ -2002,13 +2002,13 @@
 
         <!-- Finale Standing Ovation Clapping Squads Flanking Both Sides -->
         <div class="clap-squad finale-clap-left" onclick="launchCelebrationBurst(event)" title="點擊互動慶祝">
-          <svg class="clap-aura-svg" viewBox="0 0 600 500" aria-hidden="true">
-            <ellipse cx="300" cy="320" rx="270" ry="180" fill="url(#clapHaloL)" />
+          <svg class="clap-aura-svg" viewBox="0 0 680 500" aria-hidden="true">
+            <ellipse cx="340" cy="320" rx="310" ry="180" fill="url(#clapHaloL)" />
           </svg>
-          <video class="clap-video" src="assets/video/clapping_trio.webm" autoplay loop muted playsinline></video>
-          <svg class="clap-front-svg" viewBox="0 0 600 500" aria-hidden="true">
-            <use href="#sparkle-star" x="78" y="96" fill="#ffb800" class="sparkle-twinkle" />
-            <use href="#sparkle-star" x="512" y="112" fill="#ff564e" class="sparkle-twinkle" style="animation-delay:0.9s" />
+          <video class="clap-video" src="assets/video/clapping_quad_left.webm" autoplay loop muted playsinline></video>
+          <svg class="clap-front-svg" viewBox="0 0 680 500" aria-hidden="true">
+            <use href="#sparkle-star" x="34" y="96" fill="#ffb800" class="sparkle-twinkle" />
+            <use href="#sparkle-star" x="646" y="106" fill="#ff564e" class="sparkle-twinkle" style="animation-delay:0.9s" />
           </svg>
         </div>
 
